@@ -1,0 +1,73 @@
+/* CSS Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#wrapper {
+  width: 940px;
+  background-color: #ffd9b7;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 0;
+}
+
+#logo,
+#navigation {
+  display: inline-block;
+  vertical-align: top;
+  font-size: 16px;
+}
+
+#logo {
+  min-height: 130px;
+  width: 260px;
+  background-color: #b97a57;
+  margin-right: 20px;
+}
+
+#navigation {
+  min-height: 130px;
+  width: 640px;
+  background-color: #ff7f27;
+}
+
+#main_content {
+  min-height: 250px;
+  width: 880px;
+  background-color: #880015;
+  margin-top: 20px;
+  padding: 20px;
+  font-size: 16px;
+}
+
+#about,
+#advertisement {
+  display: inline-block;
+  vertical-align: top;
+}
+
+#about {
+  min-height: 250px;
+  width: 650px;
+  background-color: #ffaec9;
+  margin-right: 20px;
+}
+
+#advertisement {
+  min-height: 200px;
+  width: 155px;
+  background-color: #c8bfe7;
+}
+
+.sponsors {
+  display: inline-block;
+  vertical-align: top;
+  min-height: 65px;
+  width: 300px;
+  background-color: #ffff88;
+  margin-top: 20px;
+  margin-right: 10px;
+  font-size: 16px;
+}
